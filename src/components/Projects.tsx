@@ -104,17 +104,7 @@ export default function Projects() {
                 onMouseLeave={onLeave}
                 style={{ '--accent': project.accent } as React.CSSProperties}
               >
-                {project.video ? (
-                  <video
-                    className="project-preview project-video"
-                    aria-label={`${project.title} walkthrough`}
-                    controls
-                    playsInline
-                    preload="none"
-                    poster={project.video.poster}
-                    src={project.video.src}
-                  />
-                ) : project.preview && project.liveUrl && (
+                {project.preview && project.liveUrl && (
                   <LivePreview src={project.liveUrl} title={`${project.title} preview`} />
                 )}
                 <div className="project-top">
