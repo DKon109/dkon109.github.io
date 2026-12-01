@@ -215,6 +215,7 @@ export interface Project {
   liveUrl?: string
   githubUrl?: string
   preview?: boolean
+  video?: { src: string; poster: string }
   availabilityNote?: string
   accent: string
 }
@@ -239,7 +240,7 @@ export const projects: Project[] = [
     tags: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL'],
     liveUrl: 'https://medai-pro-instant-demo.onrender.com/',
     githubUrl: 'https://github.com/DKon109/AI-chatbot',
-    preview: true,
+    video: { src: '/medai-demo.mp4', poster: '/medai-demo-poster.jpg' },
     availabilityNote: 'Frontend opens instantly · free API may take up to 60s to wake',
     accent: 'var(--purple)',
   },

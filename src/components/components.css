@@ -746,6 +746,13 @@
   animation: previewFade 0.6s ease;
 }
 
+.project-video {
+  width: calc(100% + 36px);
+  display: block;
+  object-fit: contain;
+  pointer-events: auto;
+}
+
 @keyframes previewFade {
   from {
     opacity: 0;
