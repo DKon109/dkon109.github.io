@@ -95,17 +95,19 @@ export default function About() {
             <Reveal delay={0.16}>
               <div className="about-text">
                 <p>
-                  I build software that real people use: a bilingual community site
-                  that solves an a cappella group&apos;s recruitment problem, and an
-                  Android scam-call detection app built{' '}
-                  <strong>for an industry client</strong>. What I care about most is
-                  getting things into production — and keeping them running.
+                  I am a Master of Computer Science graduate from the University of
+                  Sydney. At <strong>Albion Place Hotel</strong> in Sydney, I build
+                  and maintain web systems for reservations, customer enquiries,
+                  online ordering, and the integration between online orders and
+                  bar ticket printing.
                 </p>
                 <p>
-                  Alongside my Master&apos;s at the University of Sydney, I build and
-                  maintain the web systems of <strong>Albion Place Hotel</strong> in
-                  Sydney: reservations, customer enquiries, online ordering, and the
-                  integration between online orders and bar ticket printing.
+                  For my university capstone, I contributed to an Android scam-call
+                  detection app <strong>for an industry client</strong>, focusing on
+                  on-device protection. I also build and run{' '}
+                  <strong>OMIYAcappella</strong>, a bilingual community website that
+                  helps an a cappella group reach new members. I care about getting
+                  useful software into production — and keeping it running.
                 </p>
                 <p>
                   Before software, I spent six years as a high-school teacher — an

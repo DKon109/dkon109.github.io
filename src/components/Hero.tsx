@@ -67,7 +67,7 @@ export default function Hero() {
         </h2>
 
         <p className="hero-sub hero-anim" style={{ ['--anim-delay' as string]: '0.28s' }}>
-          Master of Computer Science student at the University of Sydney, building
+          Master of Computer Science graduate from the University of Sydney, building
           reliable, well-tested business applications — from customer-facing web apps
           to distributed backend systems.
         </p>

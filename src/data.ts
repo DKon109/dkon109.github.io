@@ -349,10 +349,10 @@ export const education: Education[] = [
   {
     school: 'The University of Sydney',
     degree: 'Master of Computer Science',
-    period: '2025 — Present',
+    period: '2025 — 2026',
     location: 'Sydney, Australia',
     logo: '/sydney.png',
-    current: true,
+    current: false,
   },
   {
     school: 'Tsuru University',
